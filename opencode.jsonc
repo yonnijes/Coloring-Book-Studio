@@ -1,0 +1,8 @@
+{
+“$schema”: “https://opencode.ai/config.json”,
+
+// Coloring Book Studio
+“experimental”: {
+“image_generate”: {}
+}
+}
